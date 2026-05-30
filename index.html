@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario Corporativo IA - Paola Adames</title>
+    <style>
+        :root {
+            --primary-color: #0A2540;
+            --secondary-color: #00D4FF;
+            --background-light: #F6F9FC;
+            --text-dark: #32325D;
+            --text-muted: #8898AA;
+            --white: #FFFFFF;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        .header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #113c66 100%);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .header p.subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            font-weight: 300;
+        }
+        .contact-info {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .contact-info a {
+            color: var(--white);
+            text-decoration: none;
+            background-color: rgba(255,255,255,0.1);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .contact-info a:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-color: var(--secondary-color);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+            font-size: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--secondary-color);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #525f7f;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            margin-top: 60px;
+        }
+        .footer p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Glosario Técnico de Inteligencia Artificial</h1>
+        <p class="subtitle">Proyecto de Innovación Tecnológica</p>
+        
+        <div class="contact-info">
+            <a href="https://www.linkedin.com/in/paola-adames-00b718162?utm_source=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+                🔗 LinkedIn: Paola Adames
+            </a>
+            <a href="mailto:contacto@paolaadames.com">
+                ✉️ contacto@ejemplo.com
+            </a>
+            <a href="#">
+                📱 +57 300 000 0000
+            </a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Definiciones Clave</h2>
+        
+        <div class="grid">
+
+            <div class="card">
+                <h3>¿Qué es un Agente?</h3>
+                <p>Es un programa o sistema de inteligencia artificial que ejecuta tareas de forma autónoma siguiendo un conjunto de instrucciones previas.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es un Sistema Multiagente?</h3>
+                <p>Se refiere a un entorno donde varios programas o agentes de IA interactúan o ejecutan tareas al mismo tiempo de manera coordinada.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Para qué sirve un Multiagente?</h3>
+                <p>Principalmente para optimizar tiempo y recursos, dividiendo problemas complejos en subtareas que distintos agentes resuelven en paralelo para lograr un objetivo común.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es Droid?</h3>
+                <p>Es una herramienta que permite la creación y gestión de sistemas multiagentes, facilitando la automatización de flujos de trabajo técnicos.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es un Fake Bot?</h3>
+                <p>Es un programa informático diseñado específicamente para simular ser una persona real, a menudo utilizado para interactuar con usuarios en entornos digitales simulando comportamientos humanos.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Para qué sirve crear un Repositorio?</h3>
+                <p>Sirve para almacenar, organizar, gestionar y mantener un historial de versiones de información, código o datos de un proyecto de manera segura.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es GitHub?</h3>
+                <p>Es una plataforma de alojamiento en la nube donde los desarrolladores almacenan su código, gestionan proyectos, rastrean cambios y colaboran con otros profesionales a nivel mundial.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Cómo funciona el trabajo colaborativo en código?</h3>
+                <p>A través de sistemas de control de versiones, varias personas pueden trabajar en el mismo proyecto o código fuente simultáneamente sin sobrescribir ni perder la información de los demás.</p>
+            </div>
+
+            <div class="card">
+                <h3>Diferencia entre Claude y Droid</h3>
+                <p>La diferencia radica en que Claude es un "cerebro" o modelo de IA (LLM) creado para redactar, razonar y procesar lenguaje, mientras que Droid es una interfaz técnica (herramienta CLI) diseñada para que los desarrolladores automaticen la escritura o corrección de código informático a través de la terminal.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es OPEN Cloud?</h3>
+                <p>Es una plataforma de colaboración y almacenamiento en la nube, enfocada en la accesibilidad y el trabajo en equipo de manera remota.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es una sesión de uso en Ollama?</h3>
+                <p>Se refiere a la ejecución y uso local de modelos de lenguaje. Funciona bajo un esquema donde te permiten descargar, ejecutar e integrar la IA en tus proyectos de forma autónoma (cesión de uso), preservando la privacidad de la información.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué es un Sistema Predictivo de Agentes?</h3>
+                <p>Es una aplicación de inteligencia artificial avanzada capaz de anticipar comportamientos, necesidades o riesgos en un entorno mediante el análisis profundo de datos históricos y en tiempo real.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Para qué sirve hacer capacitaciones con un agente?</h3>
+                <p>Aporta mayor eficacia, escalabilidad y especialización en el entrenamiento de equipos o modelos, permitiendo un aprendizaje adaptativo e ininterrumpido.</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué son los 'Skills' en IA?</h3>
+                <p>Son un conjunto de instrucciones, capacidades o herramientas personalizadas y automatizadas que enseñan a una IA a realizar una tarea específica de manera autónoma y eficiente.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Paola Adames. Todos los derechos reservados. Proyecto de Inteligencia Artificial y Automatización.</p>
+    </footer>
+
+</body>
+</html>
